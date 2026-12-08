@@ -45,6 +45,27 @@ The project is configured for Netlify in `netlify.toml`.
 The canonical URL in `index.html`, `robots.txt` and `sitemap.xml` is
 `https://himanshurathiportfolio.netlify.app/`. Update those files if the domain changes.
 
+## Discovery and sharing
+
+The site ships the following discovery files in `public/`:
+
+- `sitemap.xml` - canonical page, resume pages and project cover images (Google image sitemap extension)
+- `robots.txt` - explicitly allows search engines and AI crawlers, and points to the sitemap
+- `llms.txt` - concise AI-readable profile for ChatGPT, Gemini, Claude, Perplexity and similar tools
+- `llms-full.txt` - full AI-readable profile with complete project case studies
+
+Update `llms.txt` and `llms-full.txt` whenever profile, project or credential
+content changes, and update `lastmod` in `sitemap.xml` when those pages change.
+
+Open Graph and Twitter/X meta tags live in `index.html` and use
+`public/assets/images/og-cover.jpg` (1200 x 630) for WhatsApp, LinkedIn,
+Telegram and other link previews. Structured data in `index.html` describes the
+person, the site and all seven projects.
+
+Project case studies can be linked directly with a query parameter, for example
+`https://himanshurathiportfolio.netlify.app/?project=kaushal`. The URL updates
+when a case study is opened or closed, so the address bar can be copied and shared.
+
 ## Content
 
 All copy and links live in `src/data/`:

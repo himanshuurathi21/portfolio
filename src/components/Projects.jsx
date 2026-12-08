@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { ArrowRight, ArrowUpRight, Mail, Sparkles } from 'lucide-react';
 import { GithubIcon } from './BrandIcons';
@@ -9,6 +9,27 @@ import TiltCard from './TiltCard';
 import ProjectModal from './ProjectModal';
 
 const ease = [0.22, 1, 0.36, 1];
+const PROJECT_PARAM = 'project';
+
+function projectFromUrl() {
+  if (typeof window === 'undefined') return null;
+  const id = new URLSearchParams(window.location.search).get(PROJECT_PARAM);
+  if (!id) return null;
+  return projects.find((project) => project.id === id) ?? null;
+}
+
+function syncProjectUrl(projectId) {
+  if (typeof window === 'undefined') return;
+
+  const url = new URL(window.location.href);
+  if (projectId) {
+    url.searchParams.set(PROJECT_PARAM, projectId);
+  } else {
+    url.searchParams.delete(PROJECT_PARAM);
+  }
+
+  window.history.replaceState(null, '', `${url.pathname}${url.search}${url.hash}`);
+}
 
 function ProjectCard({ project, onOpen }) {
   const primaryLink = project.links.live || project.links.demo;
@@ -112,7 +133,13 @@ function ProjectCard({ project, onOpen }) {
 
 export default function Projects() {
   const [activeFilter, setActiveFilter] = useState('all');
-  const [selectedProject, setSelectedProject] = useState(null);
+  const [selectedProject, setSelectedProject] = useState(projectFromUrl);
+
+  useEffect(() => {
+    const handlePopState = () => setSelectedProject(projectFromUrl());
+    window.addEventListener('popstate', handlePopState);
+    return () => window.removeEventListener('popstate', handlePopState);
+  }, []);
 
   const filteredProjects = useMemo(
     () =>
@@ -122,7 +149,15 @@ export default function Projects() {
     [activeFilter],
   );
 
-  const closeModal = useCallback(() => setSelectedProject(null), []);
+  const openProject = useCallback((project) => {
+    setSelectedProject(project);
+    syncProjectUrl(project.id);
+  }, []);
+
+  const closeModal = useCallback(() => {
+    setSelectedProject(null);
+    syncProjectUrl(null);
+  }, []);
 
   return (
     <section id="projects" className="section projects-section" aria-labelledby="projects-title">
@@ -183,7 +218,7 @@ export default function Projects() {
               <ProjectCard
                 key={project.id}
                 project={project}
-                onOpen={setSelectedProject}
+                onOpen={openProject}
               />
             ))}
           </AnimatePresence>

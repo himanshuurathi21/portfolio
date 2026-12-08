@@ -1,13 +1,73 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://himanshurathiportfolio.netlify.app/</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://himanshurathiportfolio.netlify.app/assets/images/og-cover.jpg</image:loc>
+      <image:title>Himanshu Rathi — Developer, Creator &amp; Community Leader</image:title>
+      <image:caption>Portfolio cover for Himanshu Rathi, an IT student at MIT AOE Pune who builds full-stack, AI, desktop and web projects.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://himanshurathiportfolio.netlify.app/assets/images/profile.jpg</image:loc>
+      <image:title>Himanshu Rathi portrait</image:title>
+      <image:caption>Portrait of Himanshu Rathi, developer, content creator and Vice President of CIPHER Association at MIT AOE.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://himanshurathiportfolio.netlify.app/assets/images/projects/medisoft/cover.jpg</image:loc>
+      <image:title>RATHI's MEDISOFT — pharmacy billing and inventory system</image:title>
+      <image:caption>Cover illustration for RATHI's MEDISOFT, a full-stack medical store management system with billing, inventory and expiry alerts.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://himanshurathiportfolio.netlify.app/assets/images/projects/kaushal/cover.jpg</image:loc>
+      <image:title>KAUSHAL CHAKRA — skill-bartering platform</image:title>
+      <image:caption>Cover illustration for KAUSHAL CHAKRA, a skill-exchange platform that matches fair 2–5 person barter cycles.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://himanshurathiportfolio.netlify.app/assets/images/projects/netpulse/cover.jpg</image:loc>
+      <image:title>NETPULSE — network diagnosis desktop app</image:title>
+      <image:caption>Cover illustration for NETPULSE, a Windows desktop suite for network fault diagnosis, OSI analysis and Wi-Fi site surveys.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://himanshurathiportfolio.netlify.app/assets/images/projects/greenroute/cover.jpg</image:loc>
+      <image:title>GreenRoute — multi-modal carbon route planner</image:title>
+      <image:caption>Cover illustration for GreenRoute, a route planner that compares CO₂ emissions, cost and practicality across travel modes.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://himanshurathiportfolio.netlify.app/assets/images/projects/autobiz/cover.jpg</image:loc>
+      <image:title>AutoBiz AI — AI business platform prototype</image:title>
+      <image:caption>Cover illustration for AutoBiz AI, a front-end prototype of an AI business platform for Indian SMEs.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://himanshurathiportfolio.netlify.app/assets/images/projects/spendwise/cover.jpg</image:loc>
+      <image:title>SpendWise — personal finance workspace</image:title>
+      <image:caption>Cover illustration for SpendWise, a personal finance workspace for transactions, budgets, goals, subscriptions and net worth.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://himanshurathiportfolio.netlify.app/assets/images/projects/mehfil/cover.jpg</image:loc>
+      <image:title>MEHFIL — digital loyalty system for a chai shop</image:title>
+      <image:caption>Cover illustration for MEHFIL, a mobile-first loyalty system with verified purchases and one-time reward QR codes.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://himanshurathiportfolio.netlify.app/assets/resume.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://himanshurathiportfolio.netlify.app/assets/resume-VP.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://himanshurathiportfolio.netlify.app/assets/Himanshu-Rathi-Resume.pdf</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>

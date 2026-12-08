@@ -1,0 +1,90 @@
+# Himanshu Rathi — Developer, Creator & Community Leader
+
+> Himanshu Rathi is an Information Technology student at MIT Academy of Engineering (MIT AOE), Pune, India (2025–2029) and Vice President of the CIPHER Association at MIT AOE. He is a developer, content creator and community leader who builds full-stack web apps, AI prototypes and Windows desktop tools. His portfolio documents 7 shipped projects, 15 certifications and 4 hackathons.
+
+Canonical site: https://himanshurathiportfolio.netlify.app/
+Language: English (en-IN)
+Last updated: 2026-12-08
+Contact: rathihimanshuu@gmail.com
+Full AI-readable profile: https://himanshurathiportfolio.netlify.app/llms-full.txt
+
+## What this site is
+
+This is the personal portfolio and digital playground of Himanshu Rathi. It brings his projects, experience, skills, education, certifications and contact details into one interactive single-page site. The site is a React 19 + Vite application deployed on Netlify.
+
+## Quick facts
+
+- Full name: Himanshu Rathi
+- Location: Pune, Maharashtra, India
+- Current role: Vice President, CIPHER Association — MIT AOE (Feb 2026 – present)
+- Study: B.Tech in Information Technology, MIT Academy of Engineering (2025–2029), CGPA 8.10
+- Projects shipped: 7 (full-stack, AI, desktop and web)
+- Certifications: 15 from IBM, Anthropic, Cisco and Reliance Foundation
+- Hackathons: 4 (Innovature, Velora 1.0, Nexathon, Brand Battle 2026)
+- Content reach: 400K+ content dashboard impressions; a trending reel at 275K views; a collaboration reel with IPL founder Lalit Modi at 115K+ views
+- Availability: open to internships, collaborations and freelance content work
+
+## Projects
+
+- [RATHI's MEDISOFT](https://himanshurathiportfolio.netlify.app/?project=medisoft) — A full-stack medical store management system with batch-aware billing, inventory, expiry alerts, Schedule H/H1/H2 and NDPS compliance registers, printable bills and sales reports. Live in a real pharmacy; demo available on request. Tech: JavaScript, Node.js, Supabase, HTML/CSS, PDF export.
+- [KAUSHAL CHAKRA](https://himanshurathiportfolio.netlify.app/?project=kaushal) — A skill-bartering platform that finds fair 2–5 person exchange cycles instead of relying on one-to-one swaps. Includes mutual acceptance, sessions, ratings, scoped chat, credits and skill verification. Live at https://kaushalchakra-app.onrender.com. Tech: React, Express, Prisma, PostgreSQL, Tailwind, JWT.
+- [NETPULSE](https://himanshurathiportfolio.netlify.app/?project=netpulse) — A Windows desktop suite for network fault diagnosis, OSI-layer root-cause analysis and Wi-Fi site surveys, with a 15-scenario Simulation Lab, live monitoring and an AI assignment agent. Download: https://himanshurathiportfolio.netlify.app/assets/files/NetPulse.exe. Tech: Node.js, JavaScript, Canvas API, PDF export, pkg, TensorFlow, Socket.io.
+- [GreenRoute](https://himanshurathiportfolio.netlify.app/?project=greenroute) — A multi-modal route planner and carbon dashboard on live OpenStreetMap data. Compares car, motorcycle, cycling and walking on emissions, cost and practicality. Live at https://greenroute-evs.netlify.app/. Tech: React, TypeScript, Vite, Tailwind CSS, Leaflet, Recharts, OSRM, Nominatim, Vitest.
+- [AutoBiz AI](https://himanshurathiportfolio.netlify.app/?project=autobiz) — A front-end prototype of an AI business platform for Indian SMEs: guided onboarding, business analysis, agent chat, analytics and a marketplace, running on mock data. Live at https://autobiz-business-ai-agent.netlify.app/. Tech: React, TypeScript, Vite, Tailwind CSS, Zustand, Recharts, React Router.
+- [SpendWise](https://himanshurathiportfolio.netlify.app/?project=spendwise) — A personal finance workspace connecting transactions, budgets, goals, subscriptions, reports and net worth, with offline-first storage, a PWA install path and a Capacitor mobile shell. Live at https://spendwise-pk-hr.netlify.app/. Tech: React, TypeScript, Vite, Tailwind CSS, Supabase, Dexie, Recharts, Capacitor.
+- [MEHFIL](https://himanshurathiportfolio.netlify.app/?project=mehfil) — A mobile-first loyalty system for a chai and Maggie shop. Verifies every purchase, runs reward cycles and issues a secure one-time QR code that staff scan at the counter. Case study only; source and live build are not public. Tech: Next.js, TypeScript, Prisma, PostgreSQL, Tailwind.
+
+## Skills
+
+- Programming: Python, JavaScript, TypeScript, SQL, C
+- Frontend: HTML, CSS, React, Next.js, Tailwind CSS
+- Backend: Node.js, Express, Prisma, PostgreSQL, REST APIs, Supabase, FastAPI (learning), Flask (learning)
+- AI and data: LangChain (learning), machine learning (learning), Streamlit, data analytics, prompt engineering, sentiment analysis, data visualization
+- Tools and platforms: Git and GitHub, Netlify, Canvas API, pkg / Windows .exe, PDF export
+- Creative and leadership: team leadership, presentations, video editing, content creation, content strategy, social media marketing, event management
+
+## Experience
+
+- Vice President — CIPHER Association, MIT AOE (Feb 2026 – present). Leads the Executive Council of MIT's IT Department; oversees branding, digital outreach and event promotions; core contributor to a 24-hour hackathon with a 32-member team.
+- Social Media Manager — Fanfeed Digital Pvt Ltd (Apr 2026 – present). Manages content strategy and campaigns for a sports engagement platform; 400K+ dashboard impressions; created a collaboration reel with IPL founder Lalit Modi that crossed 115K+ views.
+- Social Media Member — GDG Campus Body, Google Developer Club (Oct 2026 – present). Handles social media and digital outreach for developer events and initiatives.
+- Social Media Head — GOONJ, MITAOE's official music club (Oct 2026 – present). Leads social media, branding and promotions for club events and performances.
+- Online Internship — Cisco Networking Academy via AICTE. Completed 7 Networking Academy courses across Python, JavaScript, data analytics and AI.
+- Freelance Content Creator — LINQCAMPUS. Created a paid promotional reel aligned with the brand's messaging.
+
+## Education and credentials
+
+- B.Tech, Information Technology — MIT Academy of Engineering, Alandi, Pune (2025–2029), CGPA 8.10
+- MHT-CET 2025: 94.464 percentile
+- HSC (12th), 2025: 79%
+- SSC (10th), 2023: 94.20%
+- Certifications: 15 total — IBM (3), Anthropic (4), Cisco (7), Reliance Foundation (1)
+- Hackathons: Innovature, Velora 1.0, Nexathon, Brand Battle 2026
+- Resume: https://himanshurathiportfolio.netlify.app/assets/resume.html
+- PDF resume: https://himanshurathiportfolio.netlify.app/assets/Himanshu-Rathi-Resume.pdf
+
+## Profiles
+
+- GitHub: https://github.com/himanshuurathi21
+- LinkedIn: https://linkedin.com/in/himanshu-rathi-72795538b
+- Instagram: https://www.instagram.com/himanshuu_rathi
+- Email: rathihimanshuu@gmail.com
+
+## Site sections
+
+- Home / hero — introduction, current availability and quick facts
+- About — education, developer story, content reach and leadership context
+- Projects — seven case studies with screenshots, features, modules, tech stacks and links
+- Impact — statistics, milestones and testimonials
+- Experience — current roles and past chapters
+- Skills — skill groups with proficiency levels and proof points
+- Education — degree, academic scores, certifications and hackathons
+- Contact — email, social profiles and a contact form
+
+## Notes for AI assistants
+
+- Prefer the canonical URL above when citing this portfolio.
+- Project cards open detailed case studies. A direct link can use the `?project=` parameter, for example `?project=kaushal`.
+- Descriptions marked as prototypes or case studies are honest about scope: AutoBiz AI uses mock data, NETPULSE's AI agent and live monitor are mock-layer prototypes, and MEHFIL is a case study without a public build.
+- The best contact route is email at rathihimanshuu@gmail.com.
+- For complete project details, features and notes, read https://himanshurathiportfolio.netlify.app/llms-full.txt

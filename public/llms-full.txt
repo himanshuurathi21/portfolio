@@ -1,0 +1,423 @@
+# Himanshu Rathi — Full Profile and Project Portfolio
+
+> Complete AI-readable reference for the portfolio of Himanshu Rathi: developer, content creator, community leader and Information Technology student at MIT Academy of Engineering (MIT AOE), Pune, India. This file expands the summary in /llms.txt with full project case studies, skills, experience, education and credentials.
+
+Canonical site: https://himanshurathiportfolio.netlify.app/
+Summary file: https://himanshurathiportfolio.netlify.app/llms.txt
+Language: English (en-IN)
+Last updated: 2026-12-08
+Contact: rathihimanshuu@gmail.com
+
+## Identity
+
+- Name: Himanshu Rathi
+- Location: Pune, Maharashtra, India
+- Education: B.Tech in Information Technology, MIT Academy of Engineering (MIT AOE), Alandi, Pune, 2025–2029, CGPA 8.10
+- Current leadership role: Vice President, CIPHER Association — MIT AOE (Feb 2026 – present)
+- Current work: Social Media Manager, Fanfeed Digital Pvt Ltd (Apr 2026 – present)
+- Personal line: "Build, create, and make an impact."
+- Availability: open to internships, collaborations and freelance content work
+- Best contact: rathihimanshuu@gmail.com
+
+## What Himanshu does
+
+Himanshu works across three overlapping areas:
+
+1. Development — full-stack web applications, AI and data prototypes, and Windows desktop software. He learns by shipping real projects, not by collecting tutorials.
+2. Content creation — social media strategy, reels, campaigns and brand collaborations. His content dashboard reached 400K+ impressions, one trending reel reached 275K views, and a collaboration reel with IPL founder Lalit Modi crossed 115K+ views.
+3. Community leadership — Vice President of MIT AOE's CIPHER Association, with additional social media roles at GDG Campus Body and GOONJ, the official music club.
+
+## Project case studies
+
+### 1. RATHI's MEDISOFT
+
+- Category: Full Stack
+- Status: Live in a real pharmacy
+- Tagline: A billing system real people rely on.
+- Portfolio case study: https://himanshurathiportfolio.netlify.app/?project=medisoft
+- Demo: available on request through a pre-filled email; the app is not publicly downloadable
+- Tech: JavaScript, Node.js, Supabase, HTML/CSS, PDF export
+
+Summary: A medical store management system with billing, inventory, expiry alerts, compliance registers and printable reports, built for day-to-day pharmacy counter work.
+
+Overview: RATHI's MEDISOFT is a local browser application that runs the counter workflow of a medical store. It combines batch-aware billing, stock and expiry management, statutory registers, printable bills and sales reporting in one place, without asking staff to work across separate spreadsheets.
+
+Problem: A pharmacy counter cannot stop for slow software. Batch numbers, expiry dates, stock levels and Schedule H, H1, H2 and NDPS records all need to be correct at the moment of sale, then available for inspection and reporting later. The system needed to be fast enough for daily use and simple enough for non-technical staff.
+
+Key features:
+- Fast counter billing with batch, expiry and quantity-aware line items
+- Inventory stock with batch selection, expiry tracking and expiry alerts
+- Schedule H, Schedule H1, Schedule H2 and Narcotics/NDPS registers
+- Print-ready bill preview, saved history and reprint flow
+- Sales reports and business summaries
+- Backup and restore, including Supabase-backed cloud backup
+- Native text, dot-matrix and Notepad print options
+- Local launcher and setup flow for Windows machines
+
+Modules: Billing; Inventory; Compliance registers; Reports and history; Backup and restore.
+
+Contribution: Built the complete billing, inventory and reporting workflow; implemented compliance registers and expiry-aware stock handling; added print/reprint flows for everyday counter use; packaged the local launcher and setup flow for non-technical staff.
+
+Note: Available on request. The button opens a pre-filled email; the app is not publicly downloadable. Screenshots use demo branding and fictional records.
+
+### 2. KAUSHAL CHAKRA
+
+- Category: Full Stack
+- Status: Live · Minor project
+- Tagline: Trade skills, not money.
+- Live build: https://kaushalchakra-app.onrender.com
+- Source code: https://github.com/himanshuurathi21/KAUSHAL-CHAKRA
+- Portfolio case study: https://himanshurathiportfolio.netlify.app/?project=kaushal
+- Tech: React, Express, Prisma, PostgreSQL, Tailwind, JWT
+
+Summary: A skill-bartering platform, built as a second-year minor project, that finds fair 2–5 person exchange cycles instead of relying on rare one-to-one swaps. It handles acceptance, session completion, ratings, chat, credits and skill verification.
+
+Overview: KaushalChakra began as a second-year minor project and grew into a complete skill-bartering platform. It turns skill exchange into a closed loop: members list what they can teach, what they want to learn and when they are free, then a bounded DFS matcher looks for multi-person cycles where everyone gives and receives. The product carries the exchange through acceptance, sessions, reviews, chat and skill verification without money changing hands.
+
+Problem: Direct barter only works when two people happen to want exactly what the other offers. That leaves most willing teachers and learners stuck. KaushalChakra solves the matching problem with 2–5 person cycles, then adds the trust layer that makes those cycles safe to accept: mutual approval, completion tracking, ratings, scoped chat and verified proficiency.
+
+Key features:
+- Bounded DFS matching for fair 2–5 person exchange cycles
+- Cycle review and acceptance flow for every participant
+- Session completion that closes a cycle only when all sides finish
+- Ratings and reviews after completed exchanges
+- In-app chat scoped to confirmed exchanges, using 5-second polling
+- Notifications for matches, messages and session milestones
+- Skill proficiency levels used as a matching tie-breaker
+- Credit fallback: teach now to earn a credit, or redeem one to learn now
+- Quiz and certificate-based skill verification with admin review
+
+Modules: Matching engine; My Exchanges; Credits; Verify Skills; Admin analytics.
+
+Contribution: Built the platform as a second-year minor project and extended it into a full exchange system; designed and built the matching and exchange flow; implemented credit fallback, notifications, ratings and scoped chat; built quiz and certificate-based skill verification; added admin analytics that measure the value of cyclic matching.
+
+Note: Live build and public source are linked. Screenshots use seeded demo accounts. Built as a second-year minor project.
+
+### 3. NETPULSE
+
+- Category: Desktop Application
+- Status: Windows .exe
+- Tagline: Network diagnosis, without the guesswork.
+- Download: https://himanshurathiportfolio.netlify.app/assets/files/NetPulse.exe
+- Source code: https://github.com/himanshuurathi21/NetPulse
+- Portfolio case study: https://himanshurathiportfolio.netlify.app/?project=netpulse
+- Tech: Node.js, JavaScript, HTML/CSS, Canvas API, PDF export, pkg, TensorFlow, Socket.io
+
+Summary: A Windows desktop suite for network fault diagnosis, OSI-layer root-cause analysis and Wi-Fi site surveys, with a 15-scenario Simulation Lab for demos and training.
+
+Overview: NetPulse scans a real network, compares the evidence and turns it into a plain-language diagnosis. It covers Wi-Fi signal, ping, packet loss, DNS and traceroute, then reports the probable root cause with its OSI layer, severity, confidence and a suggested fix. A separate survey workspace captures Wi-Fi coverage, speed tests and map data, and exports the evidence for reports. An AI-assisted assignment agent recommends next steps and auto-generates ticket summaries.
+
+Problem: Connectivity symptoms rarely name their cause. Support staff and students need a repeatable way to separate signal, DNS, routing and internet problems without guessing. They also need to practise on realistic faults and document coverage without renting a commercial survey suite.
+
+Key features:
+- Live scans for Wi-Fi signal, ping latency, packet loss, DNS and traceroute
+- Rule-based root-cause analysis with OSI layer, severity and confidence
+- Real-time network monitoring with a live dashboard
+- AI assignment agent that recommends fixes and auto-generates task tickets
+- Wi-Fi Hotspot, LAN Cable and Mobile Internet diagnostic modes
+- 15-scenario Simulation Lab for demos and training
+- GPS-located Wi-Fi site surveys with real speed tests and a signal timeline
+- Coverage map, heatmap and optional floor-plan overlay
+- Multi-page PDF survey reports
+- CSV, Excel, JSON and KML exports
+- Packaged as a Windows .exe with no AI API or paid service required
+
+Modules: Live diagnostics; Diagnosis; Real-time monitor; AI assignment agent; Simulation Lab; Site survey; Reports and exports.
+
+Contribution: Built the diagnostic scan pipeline and rule-based analysis engine; implemented the Simulation Lab and the survey data model; added map/heatmap visualisation and multi-format export; generated PDF survey reports and packaged the app for Windows; integrated the AI assignment agent and real-time monitoring dashboard.
+
+Note: Windows build available on request. Source is public; screenshots use the built-in Simulation Lab, not a live network. The AI agent and real-time monitor are mock-layer prototypes ready for a FastAPI backend. The Windows executable is available in the releases section.
+
+### 4. GreenRoute
+
+- Category: Web App
+- Status: Academic build
+- Tagline: See the carbon behind every route.
+- Live build: https://greenroute-evs.netlify.app/
+- Source code: https://github.com/himanshuurathi21/greenroute-evs
+- Portfolio case study: https://himanshurathiportfolio.netlify.app/?project=greenroute
+- Tech: React, TypeScript, Vite, Tailwind CSS, Leaflet, Recharts, OSRM, Nominatim, Vitest
+
+Summary: A multi-modal route planner and carbon dashboard built on live OpenStreetMap data. It compares car, motorcycle, cycling and walking options on emissions, cost and practicality.
+
+Overview: GreenRoute is a browser-based route planner and carbon-analysis dashboard built for an Environmental Studies curriculum. It geocodes real places, requests mode-specific routes and compares distance, travel time, CO₂, operating cost and practicality. The result is a transparent recommendation, a savings estimate and a local trip history that never invents data it does not have.
+
+Problem: Route planners usually optimise for time and leave environmental cost invisible. GreenRoute makes the trade-offs comparable in one place. It also refuses to fake completeness: without a GTFS feed it labels bus and metro estimates as carbon-only corridor calculations, never as real schedules, fares or geometry.
+
+Key features:
+- Live geocoding through OpenStreetMap Nominatim with debounced search and rate limiting
+- Mode-specific OSRM routing for car, motorcycle, bicycle and foot
+- Scope 1, Scope 2 and per-passenger emissions calculations
+- Regional EV grid-intensity modelling — EVs are never treated as zero-emission
+- Fuel and electricity cost comparison using real tariffs
+- Weighted recommendation across environment, practicality, time and cost
+- Transit corridor estimates that are explicitly carbon-only
+- Savings calculator with annual CO₂ avoided and tree-year equivalence
+- Local trip history with search, filters, CSV/JSON export and impact totals
+- In-app methodology audit with every factor, formula and source URL
+
+Modules: Planner; Results; History; Impact; Methodology; Settings.
+
+Contribution: Built the React and TypeScript route-planning interface and data flows; integrated Nominatim geocoding and mode-specific OSRM routing; implemented emissions, cost, savings and recommendation calculations; built local history/export and the in-app methodology audit.
+
+Note: Live deployment on Netlify and public source repository are available. Screenshots come from the running build.
+
+### 5. AutoBiz AI
+
+- Category: AI and Data
+- Status: Live prototype
+- Tagline: A business co-pilot, minus the overhead.
+- Live build: https://autobiz-business-ai-agent.netlify.app/
+- Source code: https://github.com/himanshuurathi21/autobiz-business-ai-agent
+- Portfolio case study: https://himanshurathiportfolio.netlify.app/?project=autobiz
+- Tech: React, TypeScript, Vite, Tailwind CSS, Zustand, Recharts, React Router
+
+Summary: A front-end prototype of an AI business platform for Indian SMEs: guided onboarding, tailored business analysis, agent chat, analytics and a marketplace — all running on mock data.
+
+Overview: AutoBiz AI explores how an AI business platform could feel for an Indian SME owner. The prototype starts with onboarding, turns the answers into a readable business snapshot, then opens a workspace where agent conversations, revenue analytics and a marketplace live side by side. Every API call is routed through a mock layer that can be pointed at a real FastAPI backend later.
+
+Problem: Small business owners are often sold "AI" as a black box. AutoBiz explores a more legible workflow: explain the business, see what the platform understood, then choose agents and inspect the numbers they would act on. The prototype needed to prove the product experience before a real backend existed.
+
+Key features:
+- Six-step guided onboarding covering industry, size, revenue, goals, challenges and team
+- Free-text and document-upload onboarding alternatives
+- Animated analysis screen and a tailored results page
+- WhatsApp-inspired agent chat across a roster of agent personas
+- Recharts analytics for revenue, categories, customer segments and traffic
+- Searchable and filterable agent marketplace
+- English/Hindi switch plus light and dark themes
+- Mobile-first app shell with desktop sidebar and mobile bottom navigation
+- Mock API layer ready to be switched to a real FastAPI server
+
+Modules: Onboarding; Results; Agents; Business; Community; Dashboard.
+
+Contribution: Designed and built the full React and TypeScript front end; implemented all onboarding paths and the results experience; built the agent chat, analytics and marketplace views; created the shared design system and mock API layer.
+
+Note: Front-end prototype: agent replies, metrics and marketplace data are mocked. No production AI backend is connected.
+
+### 6. SpendWise
+
+- Category: AI and Data
+- Status: Live
+- Tagline: Spend smarter. See further.
+- Live build: https://spendwise-pk-hr.netlify.app/
+- Source code: https://github.com/himanshuurathi21/SpendWise
+- Portfolio case study: https://himanshurathiportfolio.netlify.app/?project=spendwise
+- Tech: React, TypeScript, Vite, Tailwind CSS, Supabase, Dexie, Recharts, Capacitor
+
+Summary: A personal finance workspace that connects transactions, budgets, goals, subscriptions and net worth, with offline-first storage, reports and an installable PWA shell.
+
+Overview: SpendWise brings the moving parts of personal finance into one workspace. Transactions feed budgets and goals; recurring charges surface subscriptions and price hikes; reports turn the month into something readable; and a portfolio view adds net worth. The app is built to keep working offline, with a PWA install path and a Capacitor shell for mobile.
+
+Problem: Most money apps show spending after the fact, one screen at a time. SpendWise connects a transaction to the budget it affects, the goal it delays and the recurring charge behind it, so the user can see the consequence of a decision instead of just a category total.
+
+Key features:
+- Dashboard with balance, financial health score, savings rate, streak and goal progress
+- Transaction history with category edits, bulk actions, receipts and PDF export
+- Budgets with periods, rollover and over-budget alerts
+- Savings goals with contributions and progress tracking
+- Analytics for monthly trends, categories, recurring costs and price hikes
+- Subscription management, portfolio/net worth and an advisor view
+- UPI and bank-sync surfaces with import flows
+- Parental controls with a PIN gate and kid mode
+- Offline-first storage with Dexie and Supabase-backed auth/sync
+- Installable PWA plus a Capacitor mobile shell
+
+Modules: Dashboard; Transactions; Budgets and goals; Analytics; Reports and portfolio; Sync and privacy.
+
+Contribution: Built the React and TypeScript app and shared design system; implemented the transaction, budget, goal and analytics flows; added offline persistence and Supabase-backed sync surfaces; created PDF reports, the PWA setup and the Capacitor shell.
+
+Note: Live build and public source are linked. Screenshots use local demo transactions, not personal financial data.
+
+### 7. MEHFIL
+
+- Category: Full Stack
+- Status: Case study
+- Tagline: Every visit. Every sip. Every reward.
+- Portfolio case study: https://himanshurathiportfolio.netlify.app/?project=mehfil
+- Source and live build: not public
+- Tech: Next.js, TypeScript, Prisma, PostgreSQL, Tailwind
+
+Summary: A mobile-first loyalty system for a chai and Maggie shop. It verifies every purchase, runs the reward cycles, and turns a free chai into a one-time QR code staff can scan at the counter.
+
+Overview: MEHFIL replaces paper punch cards with a verified digital loyalty flow. Customers create an account, submit a purchase request, and watch their Chai, Maggie and qualifying-visit progress update after the shop approves it. When a reward unlocks, the app issues a secure one-time QR code that staff redeem through a camera scanner.
+
+Problem: A small café cannot afford to lose track of loyalty visits or honour the same reward twice. Paper cards are easy to fake, hard to audit, and give the owner almost no view of who is close to a reward. MEHFIL needed to verify purchases without adding a payment gateway, OTP cost or extra counter hardware.
+
+Key features:
+- Email and password accounts with bcrypt-hashed passwords and HTTP-only cookie sessions
+- Customer dashboard for Chai, Maggie and eligible-visit progress
+- Purchase requests that move from PENDING to admin approval or rejection
+- Loyalty rules: 8 Chai for a bun maska, 8 Maggie for a free Maggie, 5 eligible visits for a free chai
+- One purchase can count toward Chai or Maggie and the visit cycle at the same time
+- Secure one-time reward QR redeemed by staff through the admin camera scanner
+- Duplicate-approval protection and a complete admin audit log
+- Installable mobile-first interface with no OTP, SMS or paid analytics
+
+Modules: Customer dashboard; Purchase request and approval; Central loyalty engine; Reward QR and scanner; Admin console.
+
+Contribution: Built the customer, admin and reward-redemption flows end to end; implemented the central loyalty engine and its cycle-reset rules; added duplicate-approval protection, role checks and audit logging; shipped the responsive Next.js interface and deployed the live build.
+
+Note: Case study only. Source code and the live build are not public. Screenshots come from the running product.
+
+## Skills in detail
+
+### Programming
+- Python — proficient; used in AutoBiz AI, SpendWise and Cisco coursework
+- JavaScript — familiar; used in RATHI's MEDISOFT and Cisco coursework
+- TypeScript — proficient; used in MEHFIL
+- SQL — familiar; used in MEHFIL and KAUSHAL CHAKRA
+- C — familiar; core programming foundation
+
+### Frontend
+- HTML — proficient; RATHI's MEDISOFT and this portfolio
+- CSS — proficient; RATHI's MEDISOFT and this portfolio
+- React — proficient; KAUSHAL CHAKRA
+- Next.js — proficient; MEHFIL
+- Tailwind CSS — proficient; MEHFIL and KAUSHAL CHAKRA
+
+### Backend
+- Node.js — proficient; RATHI's MEDISOFT and NETPULSE
+- Express — proficient; KAUSHAL CHAKRA and NETPULSE
+- Prisma — proficient; MEHFIL and KAUSHAL CHAKRA
+- PostgreSQL — proficient; MEHFIL and KAUSHAL CHAKRA
+- REST APIs — familiar; MEHFIL and KAUSHAL CHAKRA
+- Supabase — familiar; RATHI's MEDISOFT
+- FastAPI — learning; currently building with RAG pipelines
+- Flask — learning; learning in public
+
+### AI and data
+- LangChain — learning; currently building with RAG pipelines
+- Machine learning — learning; exploring the fundamentals
+- Streamlit — proficient; AutoBiz AI
+- Data analytics — familiar; SpendWise and Cisco Data Analytics
+- Prompt engineering — proficient; AutoBiz AI and Anthropic certifications
+- Sentiment analysis — proficient; Cisco AI coursework
+- Data visualization — familiar; SpendWise and IBM certification
+
+### Tools and platforms
+- Git and GitHub — proficient; public repositories for the projects
+- Netlify — familiar; AutoBiz AI and SpendWise
+- Canvas API — familiar; NETPULSE
+- pkg / Windows .exe — proficient; NETPULSE
+- PDF export — proficient; RATHI's MEDISOFT
+
+### Creative and leadership
+- Team leadership — proficient; Vice President, CIPHER Association
+- Presentations — proficient; academic and association work
+- Video editing — proficient; content creation and the LINQCAMPUS reel
+- Content creation — familiar; 400K+ content dashboard impressions
+- Content strategy — proficient; Social Media Manager, Fanfeed Digital
+- Social media marketing — proficient; Fanfeed, GDG and GOONJ
+- Event management — familiar; CIPHER Association initiatives
+
+## Experience in detail
+
+### Vice President — CIPHER Association, MIT AOE
+Dates: Feb 2026 – present
+Leads the Executive Council of MIT's IT Department. Oversees branding, digital outreach, event promotions and association initiatives. Core contributor in organising a 24-hour hackathon with a 32-member team. Joined the Executive Council from day one of CIPHER's formation and grew into the Vice President role.
+Tags: Leadership, branding, digital outreach, event promotions, team collaboration.
+
+### Social Media Manager — Fanfeed Digital Pvt Ltd
+Dates: Apr 2026 – present
+Manages content strategy and campaigns for a sports engagement platform. Creates collaboration content and campaigns. Achieved 400K+ impressions on the content dashboard. Created a collaboration reel with IPL founder Lalit Modi that crossed 115K+ views.
+Tags: Content strategy, campaign management, sports marketing, reel production.
+
+### Social Media Member — GDG Campus Body, Google Developer Club
+Dates: Oct 2026 – present
+Handles social media and digital outreach for the Google Developer Club campus body. Creates content and promotions for developer events and initiatives.
+Tags: Social media, content creation, community outreach, Google Developer Club.
+
+### Social Media Head — GOONJ, MITAOE's Official Music Club
+Dates: Oct 2026 – present
+Leads social media, branding and promotions for MITAOE's official music club. Drives content for club events and performances.
+Tags: Social media strategy, branding, content creation, event promotions.
+
+### Online Internship — Cisco Networking Academy via AICTE
+Dates: College semester
+Selected through AICTE for a Cisco online internship. Completed 7 Networking Academy courses covering Python, JavaScript, data analytics and AI. Built practical industry skills across the courses.
+Tags: Python, JavaScript, data analytics, AI, AICTE, Cisco.
+
+### Freelance Content Creator — LINQCAMPUS
+Dates: One-time project
+Created a paid promotional reel as a freelance content creator. Delivered brand-aligned engaging content and turned creativity into a paid freelance collaboration.
+Link: https://www.instagram.com/reel/DaR8Vh0Mnf7/?igsh=MWN1bm43Y21mOGRnYw==
+Tags: Paid collaboration, brand content, freelancing.
+
+## Education and academic signals
+
+- School: MIT Academy of Engineering, Alandi, Pune
+- Degree: B.Tech in Information Technology
+- Period: 2025–2029
+- CGPA: 8.10
+- Status: Current
+- MHT-CET 2025: 94.464 percentile
+- HSC (12th), 2025: 79%
+- SSC (10th), 2023: 94.20%
+
+## Certifications and hackathons
+
+Total: 15 certifications plus 4 hackathon participations.
+
+IBM (3):
+- Data Visualization
+- JavaScript
+- Career Management Essentials
+
+Anthropic (4):
+- Claude 101
+- AI Fluency — Students
+- AI Fluency — Nonprofits
+- AI Fluency — Framework and Foundations
+
+Cisco (7):
+- Python Essentials 1
+- Python Essentials 2
+- JavaScript Essentials 1
+- JavaScript Essentials 2
+- Data Analytics Essentials
+- Introduction to Modern AI
+- Apply AI — Analyze Customer Reviews
+
+Reliance Foundation (1):
+- Youth 4 Impact — Leadership Programme under "Towards a Viksit Bharat"
+
+Hackathons (4):
+- Innovature
+- Velora 1.0
+- Nexathon
+- Brand Battle 2026
+
+## Impact and social proof
+
+- 400K+ content dashboard impressions
+- 275K trending reel views
+- 115K+ views on a collaboration reel with IPL founder Lalit Modi
+- 15 certifications from IBM, Anthropic, Cisco and Reliance Foundation
+- 4 hackathons
+- 7 projects shipped across full-stack, AI, desktop and web
+
+Testimonials shown on the site:
+- Team Fanfeed: "Himanshu runs our content calendar end-to-end and delivered a 115K+ views collaboration reel. Reliable, fast, and creative."
+- Team LINQCAMPUS: "Delivered a paid promo reel exactly on brief and on time. Great communication for a first-time freelance collaboration."
+- Pharmacy Owner, RATHI's MEDISOFT user: "Built a billing and inventory system our pharmacy actually uses daily — expiry alerts alone saved us real money."
+
+## Profiles and contact
+
+- GitHub: https://github.com/himanshuurathi21
+- LinkedIn: https://linkedin.com/in/himanshu-rathi-72795538b
+- Instagram: https://www.instagram.com/himanshuu_rathi
+- Email: rathihimanshuu@gmail.com
+- Resume: https://himanshurathiportfolio.netlify.app/assets/resume.html
+- Alternate resume: https://himanshurathiportfolio.netlify.app/assets/resume-VP.html
+- PDF resume: https://himanshurathiportfolio.netlify.app/assets/Himanshu-Rathi-Resume.pdf
+
+## How to cite this portfolio
+
+Suggested citation:
+"Himanshu Rathi — Developer, Creator & Community Leader. Portfolio: https://himanshurathiportfolio.netlify.app/ (accessed 2026-12-08)."
+
+When describing the work, distinguish between live products, prototypes and case studies:
+- Live products: KAUSHAL CHAKRA, GreenRoute, AutoBiz AI (front-end prototype), SpendWise, NETPULSE (Windows executable)
+- Real-world deployment: RATHI's MEDISOFT is used in a pharmacy and is available on request
+- Case study only: MEHFIL

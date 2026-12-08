@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { AnimatePresence, motion } from 'motion/react';
-import { ArrowUpRight, Check, ChevronLeft, ChevronRight, Mail, X } from 'lucide-react';
+import { ArrowUpRight, Check, ChevronLeft, ChevronRight, Link2, Mail, X } from 'lucide-react';
 import { trapFocus } from '../utils/focus';
 import { GithubIcon } from './BrandIcons';
 import ProjectVisual from './ProjectVisual';
@@ -13,6 +13,8 @@ export default function ProjectModal({ project, onClose }) {
   const closeRef = useRef(null);
   const touchStartRef = useRef(null);
   const [activeIndex, setActiveIndex] = useState(0);
+  const [linkCopied, setLinkCopied] = useState(false);
+  const copyTimer = useRef(null);
 
   const gallery = project.gallery ?? [];
   const activeShot = gallery[activeIndex];
@@ -22,6 +24,13 @@ export default function ProjectModal({ project, onClose }) {
   useEffect(() => {
     setActiveIndex(0);
   }, [project.id]);
+
+  useEffect(
+    () => () => {
+      window.clearTimeout(copyTimer.current);
+    },
+    [],
+  );
 
   useEffect(() => {
     const previousFocus = document.activeElement;
@@ -94,6 +103,21 @@ export default function ProjectModal({ project, onClose }) {
 
     if (Math.abs(deltaX) > 45 && Math.abs(deltaX) > Math.abs(deltaY)) {
       stepGallery(deltaX < 0 ? 1 : -1);
+    }
+  };
+
+  const copyProjectLink = async () => {
+    const url = new URL(window.location.href);
+    url.searchParams.set('project', project.id);
+    const shareUrl = url.toString();
+
+    try {
+      await navigator.clipboard.writeText(shareUrl);
+      setLinkCopied(true);
+      window.clearTimeout(copyTimer.current);
+      copyTimer.current = window.setTimeout(() => setLinkCopied(false), 2200);
+    } catch {
+      window.prompt('Copy this project link', shareUrl);
     }
   };
 
@@ -319,6 +343,14 @@ export default function ProjectModal({ project, onClose }) {
                 Source code
               </a>
             ) : null}
+            <button type="button" className="btn btn-secondary" onClick={copyProjectLink}>
+              {linkCopied ? (
+                <Check size={16} strokeWidth={2.4} aria-hidden="true" />
+              ) : (
+                <Link2 size={16} strokeWidth={2} aria-hidden="true" />
+              )}
+              {linkCopied ? 'Link copied' : 'Copy link'}
+            </button>
           </div>
 
           {project.note ? <p className="modal-note">{project.note}</p> : null}
